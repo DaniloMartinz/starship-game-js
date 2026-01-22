@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+dist/
+
+# Archivos de entorno y configuración
+.env
+.DS_Store
+Thumbs.db
+
+# MediaPipe / Modelos (Opcional)
+# Si decides descargar los archivos .task localmente, 
+# a veces es mejor ignorarlos si son muy pesados.
+*.task
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
